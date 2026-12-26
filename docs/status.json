@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:18:31.294943",
+  "generated_at": "2026-12-26T03:51:15.225544",
   "config": {
     "hotel": "Crown Paradise Club Cancun",
     "route": "YYZ \u2192 CUN",
@@ -9,9 +9,9 @@
     "monitor_months": 6
   },
   "stats": {
-    "total_runs": 897,
+    "total_runs": 898,
     "total_deals_found": 0,
-    "last_run": "2026-12-25T22:18:13.530401"
+    "last_run": "2026-12-26T03:50:57.399226"
   },
   "last_run_result": {
     "deals_found": 0,
@@ -21,12 +21,6 @@
   },
   "recent_deals": [],
   "run_log": [
-    {
-      "timestamp": "2026-11-17T15:10:20.379938",
-      "deals_found": 0,
-      "duration_s": 18.4,
-      "error": null
-    },
     {
       "timestamp": "2026-11-18T00:12:53.100024",
       "deals_found": 0,
@@ -557,6 +551,12 @@
     },
     {
       "timestamp": "2026-12-25T22:18:13.530401",
+      "deals_found": 0,
+      "duration_s": 17.8,
+      "error": null
+    },
+    {
+      "timestamp": "2026-12-26T03:50:57.399226",
       "deals_found": 0,
       "duration_s": 17.8,
       "error": null
